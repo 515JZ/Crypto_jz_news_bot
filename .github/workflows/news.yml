@@ -35,6 +35,7 @@ jobs:
         run: |
           git config user.name "Crypto News Bot"
           git config user.email "bot@example.com"
-          git add sent_ids.txt
+                    git add sent_ids.txt
           git commit -m "Update sent news IDs" || echo "No changes"
+          git pull --rebase origin main
           git push
