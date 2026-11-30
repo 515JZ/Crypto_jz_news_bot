@@ -1,6 +1,6 @@
 name: Crypto News Bot
 
-"on":
+on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
